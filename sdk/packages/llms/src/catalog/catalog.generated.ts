@@ -14,7 +14,7 @@ export const GENERATED_PROVIDER_MODELS: {
   version: number
   providers: Record<string, Record<string, ModelInfo>>
 } = {
-  version: 1795652471541,
+  version: 1795993432179,
   providers: {
   "302ai": {
     "kimi-k3.1-pro": {
@@ -22454,9 +22454,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.6,
-        "output": 2,
-        "cacheRead": 0.15,
+        "input": 0.045,
+        "output": 0.25,
+        "cacheRead": 0.0025,
         "cacheWrite": 0
       },
       "releaseDate": "2026-06-13",
@@ -22562,8 +22562,8 @@ export const GENERATED_PROVIDER_MODELS: {
       ],
       "reasoningOptions": [],
       "pricing": {
-        "input": 0.1,
-        "output": 0.9,
+        "input": 0.09999999999999999,
+        "output": 0.88,
         "cacheRead": 0.04,
         "cacheWrite": 0
       },
@@ -22583,9 +22583,9 @@ export const GENERATED_PROVIDER_MODELS: {
         "prompt-cache"
       ],
       "pricing": {
-        "input": 0.09,
-        "output": 0.3,
-        "cacheRead": 0.09,
+        "input": 0.045,
+        "output": 0.62,
+        "cacheRead": 0.02,
         "cacheWrite": 0
       },
       "releaseDate": "2025-07-28",
