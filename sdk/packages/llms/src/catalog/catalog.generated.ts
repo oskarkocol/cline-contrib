@@ -14,7 +14,7 @@ export const GENERATED_PROVIDER_MODELS: {
   version: number
   providers: Record<string, Record<string, ModelInfo>>
 } = {
-  version: 1795652471541,
+  version: 1795993480614,
   providers: {
   "302ai": {
     "kimi-k3.1-pro": {
@@ -56316,9 +56316,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 2.566667,
-        "output": 12.833334,
-        "cacheRead": 0.256667,
+        "input": 2.56667,
+        "output": 12.833335,
+        "cacheRead": 0.256669,
         "cacheWrite": 0
       },
       "releaseDate": "2026-10-23",
@@ -56354,9 +56354,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.385001,
-        "output": 1.54,
-        "cacheRead": 0.007701,
+        "input": 0.385003,
+        "output": 1.5400019999999999,
+        "cacheRead": 0.007703,
         "cacheWrite": 0
       },
       "releaseDate": "2026-10-17",
@@ -56388,9 +56388,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 2.566667,
-        "output": 12.833336,
-        "cacheRead": 0.128336,
+        "input": 2.56667,
+        "output": 12.833335,
+        "cacheRead": 0.12833399999999998,
         "cacheWrite": 0
       },
       "releaseDate": "2026-10-13",
@@ -56459,10 +56459,10 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 2.566667,
-        "output": 12.833336,
-        "cacheRead": 0.128336,
-        "cacheWrite": 3.208337
+        "input": 2.56667,
+        "output": 12.833335,
+        "cacheRead": 0.12833399999999998,
+        "cacheWrite": 0
       },
       "releaseDate": "2026-09-29",
       "family": "gpt-sol",
@@ -56567,10 +56567,10 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.128336,
-        "output": 0.64167,
-        "cacheRead": 0.012837,
-        "cacheWrite": 0.16042
+        "input": 0.12833399999999998,
+        "output": 0.641668,
+        "cacheRead": 0.012835000000000001,
+        "cacheWrite": 0
       },
       "releaseDate": "2026-09-22",
       "family": "gpt-luna",
@@ -56603,10 +56603,10 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 12.833336,
+        "input": 12.833335,
         "output": 64.166668,
-        "cacheRead": 1.283335,
-        "cacheWrite": 16.041669
+        "cacheRead": 1.283337,
+        "cacheWrite": 0
       },
       "releaseDate": "2026-09-04",
       "family": "gpt-astra",
@@ -56638,9 +56638,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.962503,
-        "output": 4.812501,
-        "cacheRead": 0.096252,
+        "input": 0.9625009999999999,
+        "output": 4.8125,
+        "cacheRead": 0.096251,
         "cacheWrite": 0
       },
       "releaseDate": "2026-09-02",
@@ -56706,9 +56706,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.385001,
-        "output": 3.208337,
-        "cacheRead": 0.038502,
+        "input": 0.385003,
+        "output": 3.2083350000000004,
+        "cacheRead": 0.038501,
         "cacheWrite": 0
       },
       "releaseDate": "2026-07-21",
@@ -56738,8 +56738,8 @@ export const GENERATED_PROVIDER_MODELS: {
       ],
       "pricing": {
         "input": 3.850003,
-        "output": 19.250002,
-        "cacheRead": 0.385001,
+        "output": 19.250001,
+        "cacheRead": 0.385003,
         "cacheWrite": 0
       },
       "releaseDate": "2026-07-16",
@@ -56762,9 +56762,9 @@ export const GENERATED_PROVIDER_MODELS: {
       ],
       "reasoningOptions": [],
       "pricing": {
-        "input": 1.219167,
-        "output": 5.133334,
-        "cacheRead": 0.243836,
+        "input": 1.219169,
+        "output": 5.133336,
+        "cacheRead": 0.243834,
         "cacheWrite": 0
       },
       "releaseDate": "2026-06-12",
@@ -56801,8 +56801,8 @@ export const GENERATED_PROVIDER_MODELS: {
       ],
       "pricing": {
         "input": 1.694002,
-        "output": 5.082003,
-        "cacheRead": 0.056467,
+        "output": 5.082,
+        "cacheRead": 0.056468,
         "cacheWrite": 0
       },
       "releaseDate": "2026-04-24",
@@ -56830,9 +56830,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 1.219167,
-        "output": 5.133334,
-        "cacheRead": 0.205333,
+        "input": 1.219169,
+        "output": 5.133336,
+        "cacheRead": 0.20533600000000002,
         "cacheWrite": 0
       },
       "releaseDate": "2026-04-20",
