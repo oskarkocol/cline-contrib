@@ -14,7 +14,7 @@ export const GENERATED_PROVIDER_MODELS: {
   version: number
   providers: Record<string, Record<string, ModelInfo>>
 } = {
-  version: 1795652471541,
+  version: 1796598805839,
   providers: {
   "302ai": {
     "kimi-k3.1-pro": {
@@ -134313,8 +134313,8 @@ export const GENERATED_PROVIDER_MODELS: {
         "temperature"
       ],
       "pricing": {
-        "input": 0.1,
-        "output": 0.3,
+        "input": 0.09999999999999999,
+        "output": 0.39999999999999997,
         "cacheRead": 0,
         "cacheWrite": 0
       },
