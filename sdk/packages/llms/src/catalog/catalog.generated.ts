@@ -14,7 +14,7 @@ export const GENERATED_PROVIDER_MODELS: {
   version: number
   providers: Record<string, Record<string, ModelInfo>>
 } = {
-  version: 1795652471541,
+  version: 1796598330591,
   providers: {
   "302ai": {
     "kimi-k3.1-pro": {
@@ -164229,9 +164229,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.0975,
-        "output": 0.39,
-        "cacheRead": 0.00975,
+        "input": 0.17549999,
+        "output": 0.70199999,
+        "cacheRead": 0.017549989999999998,
         "cacheWrite": 0
       },
       "releaseDate": "2026-10-19",
@@ -164266,10 +164266,10 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.1105,
-        "output": 0.5525,
-        "cacheRead": 0.01105,
-        "cacheWrite": 0.138125
+        "input": 0.117,
+        "output": 0.58499999,
+        "cacheRead": 0.0117,
+        "cacheWrite": 0
       },
       "releaseDate": "2026-10-07",
       "family": "claude-haiku"
@@ -164300,10 +164300,10 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 2.21,
-        "output": 11.05,
-        "cacheRead": 0.1105,
-        "cacheWrite": 2.7625
+        "input": 2.34,
+        "output": 11.7,
+        "cacheRead": 0.117,
+        "cacheWrite": 0
       },
       "releaseDate": "2026-09-28",
       "family": "claude-sonnet"
@@ -164369,9 +164369,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 2.21,
-        "output": 6.63,
-        "cacheRead": 0.5525,
+        "input": 2.34,
+        "output": 7.02,
+        "cacheRead": 0.58499999,
         "cacheWrite": 0
       },
       "releaseDate": "2026-09-21",
@@ -164403,9 +164403,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.82875,
-        "output": 4.14375,
-        "cacheRead": 0.082875,
+        "input": 0.8775,
+        "output": 4.3875,
+        "cacheRead": 0.08775,
         "cacheWrite": 0
       },
       "releaseDate": "2026-09-02",
@@ -164448,9 +164448,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.1105,
-        "output": 0.3315,
-        "cacheRead": 0,
+        "input": 0.054599999999999996,
+        "output": 0.23919999,
+        "cacheRead": 0.0533,
         "cacheWrite": 0
       },
       "releaseDate": "2026-08-26",
@@ -164482,9 +164482,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.16575,
-        "output": 0.7735,
-        "cacheRead": 0.0442,
+        "input": 0.027378,
+        "output": 0.8775,
+        "cacheRead": 0.0027378000000000003,
         "cacheWrite": 0
       },
       "releaseDate": "2026-08-14",
@@ -164513,9 +164513,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.663,
-        "output": 1.2155,
-        "cacheRead": 0.221,
+        "input": 0.70199999,
+        "output": 1.287,
+        "cacheRead": 0.234,
         "cacheWrite": 0
       },
       "releaseDate": "2026-08-14",
@@ -164547,9 +164547,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.7293,
-        "output": 2.7625,
-        "cacheRead": 0.0442,
+        "input": 0.7722,
+        "output": 2.925,
+        "cacheRead": 0.0468,
         "cacheWrite": 0
       },
       "releaseDate": "2026-08-13",
@@ -164615,9 +164615,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 5.525,
-        "output": 33.15,
-        "cacheRead": 0.5525,
+        "input": 5.85,
+        "output": 35.1,
+        "cacheRead": 0.58499999,
         "cacheWrite": 0
       },
       "releaseDate": "2026-04-23",
@@ -164653,9 +164653,9 @@ export const GENERATED_PROVIDER_MODELS: {
         "temperature"
       ],
       "pricing": {
-        "input": 0.3315,
-        "output": 1.105,
-        "cacheRead": 0,
+        "input": 0.35099999000000004,
+        "output": 1.17,
+        "cacheRead": 0.117,
         "cacheWrite": 0
       },
       "releaseDate": "2025-07-22",
@@ -164672,9 +164672,9 @@ export const GENERATED_PROVIDER_MODELS: {
         "temperature"
       ],
       "pricing": {
-        "input": 0.05525,
-        "output": 0.25415,
-        "cacheRead": 0,
+        "input": 0.0585,
+        "output": 0.2691,
+        "cacheRead": 0.02925,
         "cacheWrite": 0
       },
       "releaseDate": "2024-12-06",
