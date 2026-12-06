@@ -14,7 +14,7 @@ export const GENERATED_PROVIDER_MODELS: {
   version: number
   providers: Record<string, Record<string, ModelInfo>>
 } = {
-  version: 1795652471541,
+  version: 1796598273065,
   providers: {
   "302ai": {
     "kimi-k3.1-pro": {
@@ -222519,8 +222519,8 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0,
-        "output": 0,
+        "input": 0.19709999,
+        "output": 0.19709999,
         "cacheRead": 0,
         "cacheWrite": 0
       },
@@ -222557,8 +222557,8 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0,
-        "output": 0,
+        "input": 1.5987,
+        "output": 1.5987,
         "cacheRead": 0,
         "cacheWrite": 0
       },
@@ -222589,8 +222589,8 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0,
-        "output": 0,
+        "input": 0.33079999,
+        "output": 0.33079999,
         "cacheRead": 0,
         "cacheWrite": 0
       },
@@ -222622,8 +222622,8 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0,
-        "output": 0,
+        "input": 0.6155999999999999,
+        "output": 0.6155999999999999,
         "cacheRead": 0,
         "cacheWrite": 0
       },
@@ -222654,8 +222654,8 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0,
-        "output": 0,
+        "input": 0.34609999,
+        "output": 0.34609999,
         "cacheRead": 0,
         "cacheWrite": 0
       },
@@ -222687,8 +222687,8 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0,
-        "output": 0,
+        "input": 1.4586000000000001,
+        "output": 1.4586000000000001,
         "cacheRead": 0,
         "cacheWrite": 0
       },
@@ -222720,8 +222720,8 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0,
-        "output": 0,
+        "input": 0.6932,
+        "output": 0.6932,
         "cacheRead": 0,
         "cacheWrite": 0
       },
@@ -222752,8 +222752,8 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0,
-        "output": 0,
+        "input": 0.111,
+        "output": 0.111,
         "cacheRead": 0,
         "cacheWrite": 0
       },
@@ -222790,8 +222790,8 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0,
-        "output": 0,
+        "input": 1.6995,
+        "output": 1.6995,
         "cacheRead": 0,
         "cacheWrite": 0
       },
@@ -222823,8 +222823,8 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0,
-        "output": 0,
+        "input": 0.13549999999999998,
+        "output": 0.13549999999999998,
         "cacheRead": 0,
         "cacheWrite": 0
       },
@@ -222856,8 +222856,8 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0,
-        "output": 0,
+        "input": 0.0348,
+        "output": 0.0348,
         "cacheRead": 0,
         "cacheWrite": 0
       },
@@ -222894,8 +222894,8 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0,
-        "output": 0,
+        "input": 1.5565,
+        "output": 1.5565,
         "cacheRead": 0,
         "cacheWrite": 0
       },
@@ -222927,8 +222927,8 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0,
-        "output": 0,
+        "input": 0.1163,
+        "output": 0.1163,
         "cacheRead": 0,
         "cacheWrite": 0
       },
@@ -222960,8 +222960,8 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0,
-        "output": 0,
+        "input": 0.0295,
+        "output": 0.0295,
         "cacheRead": 0,
         "cacheWrite": 0
       },
@@ -222998,8 +222998,8 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0,
-        "output": 0,
+        "input": 1.6494,
+        "output": 1.6494,
         "cacheRead": 0,
         "cacheWrite": 0
       },
@@ -223031,8 +223031,8 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0,
-        "output": 0,
+        "input": 0.1002,
+        "output": 0.1002,
         "cacheRead": 0,
         "cacheWrite": 0
       },
@@ -223064,8 +223064,8 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0,
-        "output": 0,
+        "input": 0.0294,
+        "output": 0.0294,
         "cacheRead": 0,
         "cacheWrite": 0
       },
