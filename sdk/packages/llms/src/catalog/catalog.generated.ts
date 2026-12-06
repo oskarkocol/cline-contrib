@@ -14,7 +14,7 @@ export const GENERATED_PROVIDER_MODELS: {
   version: number
   providers: Record<string, Record<string, ModelInfo>>
 } = {
-  version: 1795652471541,
+  version: 1796598495552,
   providers: {
   "302ai": {
     "kimi-k3.1-pro": {
@@ -227660,9 +227660,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.6,
+        "input": 1.2,
         "output": 3,
-        "cacheRead": 0.06,
+        "cacheRead": 0.0625,
         "cacheWrite": 0
       },
       "releaseDate": "2026-10-13",
@@ -227706,9 +227706,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.582,
-        "output": 2.91,
-        "cacheRead": 0.0582,
+        "input": 0.6,
+        "output": 3,
+        "cacheRead": 0.059999989999999996,
         "cacheWrite": 0
       },
       "releaseDate": "2026-09-29",
@@ -227780,7 +227780,7 @@ export const GENERATED_PROVIDER_MODELS: {
       "pricing": {
         "input": 0.6,
         "output": 3,
-        "cacheRead": 0.12,
+        "cacheRead": 0.11999999,
         "cacheWrite": 0
       },
       "releaseDate": "2026-09-22",
@@ -227892,9 +227892,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.0873,
-        "output": 0.1455,
-        "cacheRead": 0.010864,
+        "input": 0.09,
+        "output": 0.15,
+        "cacheRead": 0.0112,
         "cacheWrite": 0
       },
       "releaseDate": "2026-08-26",
@@ -227923,9 +227923,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.317772,
-        "output": 0.998712,
-        "cacheRead": 0.06596,
+        "input": 0.3276,
+        "output": 1.0296,
+        "cacheRead": 0.068,
         "cacheWrite": 0
       },
       "releaseDate": "2026-08-14",
@@ -228002,9 +228002,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.9,
+        "input": 0.8999999999999999,
         "output": 4.5,
-        "cacheRead": 0.12,
+        "cacheRead": 0.11999999,
         "cacheWrite": 0
       },
       "releaseDate": "2026-07-16",
