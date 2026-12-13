@@ -14,7 +14,7 @@ export const GENERATED_PROVIDER_MODELS: {
   version: number
   providers: Record<string, Record<string, ModelInfo>>
 } = {
-  version: 1795652471541,
+  version: 1797203227864,
   providers: {
   "302ai": {
     "kimi-k3.1-pro": {
@@ -136461,7 +136461,7 @@ export const GENERATED_PROVIDER_MODELS: {
       "pricing": {
         "input": 0.3,
         "output": 1.2,
-        "cacheRead": 0.15,
+        "cacheRead": 0,
         "cacheWrite": 0
       },
       "releaseDate": "2026-02-12",
@@ -136490,7 +136490,7 @@ export const GENERATED_PROVIDER_MODELS: {
       "pricing": {
         "input": 0.8,
         "output": 2.56,
-        "cacheRead": 0.2,
+        "cacheRead": 0,
         "cacheWrite": 0
       },
       "releaseDate": "2026-02-12",
@@ -136516,7 +136516,7 @@ export const GENERATED_PROVIDER_MODELS: {
       "pricing": {
         "input": 0.45,
         "output": 2.25,
-        "cacheRead": 0.07,
+        "cacheRead": 0,
         "cacheWrite": 0
       },
       "releaseDate": "2026-01-27",
@@ -136565,7 +136565,7 @@ export const GENERATED_PROVIDER_MODELS: {
       "pricing": {
         "input": 0.4,
         "output": 1.75,
-        "cacheRead": 0.08,
+        "cacheRead": 0,
         "cacheWrite": 0
       },
       "releaseDate": "2025-12-22",
@@ -136589,7 +136589,7 @@ export const GENERATED_PROVIDER_MODELS: {
       "pricing": {
         "input": 0.26,
         "output": 0.38,
-        "cacheRead": 0.13,
+        "cacheRead": 0,
         "cacheWrite": 0
       },
       "releaseDate": "2025-12-01",
@@ -136634,7 +136634,7 @@ export const GENERATED_PROVIDER_MODELS: {
       "pricing": {
         "input": 0.26,
         "output": 0.38,
-        "cacheRead": 0.13,
+        "cacheRead": 0,
         "cacheWrite": 0
       },
       "releaseDate": "2025-10-10",
