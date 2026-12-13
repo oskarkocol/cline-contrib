@@ -14,7 +14,7 @@ export const GENERATED_PROVIDER_MODELS: {
   version: number
   providers: Record<string, Record<string, ModelInfo>>
 } = {
-  version: 1795652471541,
+  version: 1797203213873,
   providers: {
   "302ai": {
     "kimi-k3.1-pro": {
@@ -108132,10 +108132,10 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.2907,
-        "output": 1.1508,
-        "cacheRead": 0.0303,
-        "cacheWrite": 0
+        "input": 0.290858,
+        "output": 1.151315,
+        "cacheRead": 0.030298,
+        "cacheWrite": 0.290858
       },
       "releaseDate": "2026-10-19",
       "family": "minimax-m-flash"
@@ -108168,10 +108168,10 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.2907,
-        "output": 1.2114,
-        "cacheRead": 0.0182,
-        "cacheWrite": 0
+        "input": 0.290858,
+        "output": 1.21191,
+        "cacheRead": 0.018179,
+        "cacheWrite": 0.290858
       },
       "releaseDate": "2026-10-17",
       "family": "deepseek-flash"
@@ -108197,10 +108197,10 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.848,
-        "output": 1.696,
-        "cacheRead": 0.0121,
-        "cacheWrite": 0
+        "input": 0.848337,
+        "output": 1.696674,
+        "cacheRead": 0.012119,
+        "cacheWrite": 0.848337
       },
       "releaseDate": "2026-09-22",
       "family": "mimo-pro",
@@ -108244,10 +108244,10 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.3029,
-        "output": 1.2114,
-        "cacheRead": 0.0606,
-        "cacheWrite": 0
+        "input": 0.302978,
+        "output": 1.21191,
+        "cacheRead": 0.060596,
+        "cacheWrite": 0.302978
       },
       "releaseDate": "2026-09-10",
       "family": "deepseek-flash"
@@ -108278,10 +108278,10 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.1575,
-        "output": 0.533,
-        "cacheRead": 0.0303,
-        "cacheWrite": 0
+        "input": 0.157548,
+        "output": 0.53324,
+        "cacheRead": 0.030298,
+        "cacheWrite": 0.157548
       },
       "releaseDate": "2026-08-26",
       "family": "glm-flash"
@@ -108314,10 +108314,10 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.5088,
-        "output": 3.0285,
-        "cacheRead": 0.0969,
-        "cacheWrite": 0
+        "input": 0.509002,
+        "output": 3.029775,
+        "cacheRead": 0.096953,
+        "cacheWrite": 0.509002
       },
       "releaseDate": "2026-08-14",
       "family": "qwen"
@@ -108346,10 +108346,10 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 1.696,
-        "output": 5.3302,
-        "cacheRead": 0.3029,
-        "cacheWrite": 0
+        "input": 1.696674,
+        "output": 5.332404,
+        "cacheRead": 0.302978,
+        "cacheWrite": 1.696674
       },
       "releaseDate": "2026-08-14",
       "family": "glm"
@@ -108381,10 +108381,10 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.4361,
-        "output": 1.3325,
-        "cacheRead": 0.0848,
-        "cacheWrite": 0
+        "input": 0.436288,
+        "output": 1.333101,
+        "cacheRead": 0.084834,
+        "cacheWrite": 0.436288
       },
       "releaseDate": "2026-07-31",
       "family": "deepseek-flash"
@@ -108408,10 +108408,10 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.3392,
-        "output": 2.0594,
-        "cacheRead": 0.0727,
-        "cacheWrite": 0
+        "input": 0.339335,
+        "output": 2.060247,
+        "cacheRead": 0.072715,
+        "cacheWrite": 0.339335
       },
       "releaseDate": "2026-04-17",
       "family": "qwen"
@@ -108440,10 +108440,10 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.1575,
-        "output": 0.6057,
-        "cacheRead": 0.0485,
-        "cacheWrite": 0
+        "input": 0.157548,
+        "output": 0.605955,
+        "cacheRead": 0.048476,
+        "cacheWrite": 0.157548
       },
       "releaseDate": "2025-08-05",
       "family": "gpt-oss"
