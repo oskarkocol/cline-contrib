@@ -14,7 +14,7 @@ export const GENERATED_PROVIDER_MODELS: {
   version: number
   providers: Record<string, Record<string, ModelInfo>>
 } = {
-  version: 1795652471541,
+  version: 1797203170068,
   providers: {
   "302ai": {
     "kimi-k3.1-pro": {
@@ -56460,9 +56460,9 @@ export const GENERATED_PROVIDER_MODELS: {
       ],
       "pricing": {
         "input": 2.566667,
-        "output": 12.833336,
-        "cacheRead": 0.128336,
-        "cacheWrite": 3.208337
+        "output": 12.833333,
+        "cacheRead": 0.128333,
+        "cacheWrite": 0
       },
       "releaseDate": "2026-09-29",
       "family": "gpt-sol",
@@ -56567,10 +56567,10 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.128336,
-        "output": 0.64167,
-        "cacheRead": 0.012837,
-        "cacheWrite": 0.16042
+        "input": 0.128333,
+        "output": 0.641667,
+        "cacheRead": 0.012835,
+        "cacheWrite": 0
       },
       "releaseDate": "2026-09-22",
       "family": "gpt-luna",
@@ -56603,10 +56603,10 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 12.833336,
-        "output": 64.166668,
-        "cacheRead": 1.283335,
-        "cacheWrite": 16.041669
+        "input": 12.833333,
+        "output": 64.166667,
+        "cacheRead": 1.283333,
+        "cacheWrite": 0
       },
       "releaseDate": "2026-09-04",
       "family": "gpt-astra",
@@ -56638,9 +56638,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.962503,
-        "output": 4.812501,
-        "cacheRead": 0.096252,
+        "input": 1.925,
+        "output": 9.625,
+        "cacheRead": 0.1925,
         "cacheWrite": 0
       },
       "releaseDate": "2026-09-02",
