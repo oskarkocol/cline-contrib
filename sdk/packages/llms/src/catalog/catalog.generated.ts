@@ -14,7 +14,7 @@ export const GENERATED_PROVIDER_MODELS: {
   version: number
   providers: Record<string, Record<string, ModelInfo>>
 } = {
-  version: 1795652471541,
+  version: 1797203312476,
   providers: {
   "302ai": {
     "kimi-k3.1-pro": {
@@ -247273,7 +247273,7 @@ export const GENERATED_PROVIDER_MODELS: {
         "input": 4,
         "output": 20,
         "cacheRead": 0.2,
-        "cacheWrite": 5
+        "cacheWrite": 0
       },
       "releaseDate": "2026-09-22",
       "family": "claude-opus",
@@ -247463,7 +247463,7 @@ export const GENERATED_PROVIDER_MODELS: {
         "input": 10,
         "output": 50,
         "cacheRead": 0.25,
-        "cacheWrite": 12.5
+        "cacheWrite": 0
       },
       "releaseDate": "2026-09-01",
       "family": "claude-fable",
@@ -247498,9 +247498,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.075,
-        "output": 0.25,
-        "cacheRead": 0.015,
+        "input": 0.15,
+        "output": 0.5,
+        "cacheRead": 0.03,
         "cacheWrite": 0
       },
       "releaseDate": "2026-08-26",
@@ -247571,9 +247571,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 1.4,
-        "output": 4.4,
-        "cacheRead": 0.26,
+        "input": 0.7,
+        "output": 2.2,
+        "cacheRead": 0.13,
         "cacheWrite": 0
       },
       "releaseDate": "2026-08-14",
@@ -247719,10 +247719,10 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 4,
-        "output": 20,
-        "cacheRead": 0.4,
-        "cacheWrite": 5
+        "input": 5,
+        "output": 30,
+        "cacheRead": 0.5,
+        "cacheWrite": 6.25
       },
       "releaseDate": "2026-07-09",
       "family": "gpt-sol"
@@ -247792,7 +247792,7 @@ export const GENERATED_PROVIDER_MODELS: {
       "pricing": {
         "input": 2,
         "output": 6,
-        "cacheRead": 0.5,
+        "cacheRead": 0.3,
         "cacheWrite": 0
       },
       "releaseDate": "2026-07-08",
@@ -247825,7 +247825,7 @@ export const GENERATED_PROVIDER_MODELS: {
         "input": 2,
         "output": 10,
         "cacheRead": 0.2,
-        "cacheWrite": 2.5
+        "cacheWrite": 0
       },
       "releaseDate": "2026-06-30",
       "family": "claude-sonnet",
@@ -247945,7 +247945,7 @@ export const GENERATED_PROVIDER_MODELS: {
         "input": 10,
         "output": 50,
         "cacheRead": 1,
-        "cacheWrite": 12.5
+        "cacheWrite": 0
       },
       "releaseDate": "2026-06-09",
       "family": "claude-fable",
@@ -247975,7 +247975,7 @@ export const GENERATED_PROVIDER_MODELS: {
       "pricing": {
         "input": 0.4,
         "output": 1.6,
-        "cacheRead": 0.08,
+        "cacheRead": 0.04,
         "cacheWrite": 0.5
       },
       "releaseDate": "2026-06-02",
@@ -248072,7 +248072,7 @@ export const GENERATED_PROVIDER_MODELS: {
         "input": 5,
         "output": 25,
         "cacheRead": 0.5,
-        "cacheWrite": 6.25
+        "cacheWrite": 0
       },
       "releaseDate": "2026-05-28",
       "family": "claude-opus",
@@ -248100,7 +248100,7 @@ export const GENERATED_PROVIDER_MODELS: {
       "pricing": {
         "input": 1.25,
         "output": 3.75,
-        "cacheRead": 0.25,
+        "cacheRead": 0.125,
         "cacheWrite": 1.5625
       },
       "releaseDate": "2026-05-21",
@@ -248489,7 +248489,7 @@ export const GENERATED_PROVIDER_MODELS: {
         "input": 5,
         "output": 25,
         "cacheRead": 0.5,
-        "cacheWrite": 6.25
+        "cacheWrite": 0
       },
       "releaseDate": "2026-04-16",
       "family": "claude-opus",
@@ -248572,7 +248572,7 @@ export const GENERATED_PROVIDER_MODELS: {
       "pricing": {
         "input": 0.5,
         "output": 3,
-        "cacheRead": 0.1,
+        "cacheRead": 0.05,
         "cacheWrite": 0.625
       },
       "releaseDate": "2026-04-02",
@@ -248780,8 +248780,8 @@ export const GENERATED_PROVIDER_MODELS: {
         "prompt-cache"
       ],
       "pricing": {
-        "input": 2,
-        "output": 6,
+        "input": 1.25,
+        "output": 2.5,
         "cacheRead": 0.2,
         "cacheWrite": 0
       },
@@ -248802,8 +248802,8 @@ export const GENERATED_PROVIDER_MODELS: {
         "prompt-cache"
       ],
       "pricing": {
-        "input": 2,
-        "output": 6,
+        "input": 1.25,
+        "output": 2.5,
         "cacheRead": 0.2,
         "cacheWrite": 0
       },
@@ -248906,7 +248906,7 @@ export const GENERATED_PROVIDER_MODELS: {
       "pricing": {
         "input": 0.1,
         "output": 0.4,
-        "cacheRead": 0.02,
+        "cacheRead": 0.01,
         "cacheWrite": 0.125
       },
       "releaseDate": "2026-02-23",
@@ -248986,7 +248986,7 @@ export const GENERATED_PROVIDER_MODELS: {
         "input": 3,
         "output": 15,
         "cacheRead": 0.3,
-        "cacheWrite": 3.75
+        "cacheWrite": 0
       },
       "releaseDate": "2026-02-17",
       "family": "claude-sonnet",
@@ -249021,7 +249021,7 @@ export const GENERATED_PROVIDER_MODELS: {
       "pricing": {
         "input": 0.4,
         "output": 2.4,
-        "cacheRead": 0.08,
+        "cacheRead": 0.04,
         "cacheWrite": 0.5
       },
       "releaseDate": "2026-02-16",
@@ -249292,7 +249292,7 @@ export const GENERATED_PROVIDER_MODELS: {
         "input": 5,
         "output": 25,
         "cacheRead": 0.5,
-        "cacheWrite": 6.25
+        "cacheWrite": 0
       },
       "releaseDate": "2026-02-05",
       "family": "claude-opus",
@@ -249562,7 +249562,7 @@ export const GENERATED_PROVIDER_MODELS: {
         "input": 0.5,
         "output": 3,
         "cacheRead": 0.05,
-        "cacheWrite": 1
+        "cacheWrite": 0
       },
       "releaseDate": "2025-12-17",
       "family": "gemini-flash",
@@ -249821,7 +249821,7 @@ export const GENERATED_PROVIDER_MODELS: {
         "input": 5,
         "output": 25,
         "cacheRead": 0.5,
-        "cacheWrite": 6.25
+        "cacheWrite": 0
       },
       "releaseDate": "2025-11-24",
       "family": "claude-opus",
@@ -250016,7 +250016,7 @@ export const GENERATED_PROVIDER_MODELS: {
         "input": 1,
         "output": 5,
         "cacheRead": 0.1,
-        "cacheWrite": 1.25
+        "cacheWrite": 0
       },
       "releaseDate": "2025-10-15",
       "family": "claude-haiku",
