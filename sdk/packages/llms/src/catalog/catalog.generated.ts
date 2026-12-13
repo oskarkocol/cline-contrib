@@ -14,7 +14,7 @@ export const GENERATED_PROVIDER_MODELS: {
   version: number
   providers: Record<string, Record<string, ModelInfo>>
 } = {
-  version: 1795652471541,
+  version: 1797203264593,
   providers: {
   "302ai": {
     "kimi-k3.1-pro": {
@@ -196932,10 +196932,10 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.1,
-        "output": 0.3,
-        "cacheRead": 0.025,
-        "cacheWrite": 0.1
+        "input": 0.2,
+        "output": 0.6,
+        "cacheRead": 0,
+        "cacheWrite": 0
       },
       "releaseDate": "2026-11-04"
     },
@@ -196999,10 +196999,10 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.175,
+        "input": 0.04368,
         "output": 0.7,
-        "cacheRead": 0.007,
-        "cacheWrite": 0.175
+        "cacheRead": 0.0024,
+        "cacheWrite": 0.04368
       },
       "releaseDate": "2026-10-17",
       "family": "deepseek-flash"
@@ -197498,8 +197498,8 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.45,
-        "output": 3.2,
+        "input": 0.24,
+        "output": 2.2,
         "cacheRead": 0.05,
         "cacheWrite": 0
       },
@@ -198796,7 +198796,7 @@ export const GENERATED_PROVIDER_MODELS: {
       "pricing": {
         "input": 0.35,
         "output": 0.75,
-        "cacheRead": 0,
+        "cacheRead": 0.315,
         "cacheWrite": 0
       },
       "releaseDate": "2025-08-05",
@@ -198825,9 +198825,9 @@ export const GENERATED_PROVIDER_MODELS: {
         }
       ],
       "pricing": {
-        "input": 0.07,
+        "input": 0.2,
         "output": 0.3,
-        "cacheRead": 0,
+        "cacheRead": 0.18,
         "cacheWrite": 0
       },
       "releaseDate": "2025-08-05",
